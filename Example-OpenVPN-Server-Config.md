@@ -17,7 +17,7 @@ duplicate-cn
 ifconfig-pool-persist <path to pool persist TXT file>
 keepalive 10 120
 key <path to server key>
-log-append /var/log/openvpn.log
+log-append <path to OpenVPN log>
 management 127.0.0.1 <random port>
 persist-key
 persist-tun
